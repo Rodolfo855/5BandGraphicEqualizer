@@ -5583,6 +5583,16 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 48.26) (xy 146.05 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cedfd36e-c5bc-45cd-8f32-c817c7ad8bdf")
+	)
+	(wire
+		(pts
 			(xy 190.5 139.7) (xy 194.31 139.7)
 		)
 		(stroke
@@ -5590,6 +5600,16 @@
 			(type default)
 		)
 		(uuid "d004c2b9-c16b-4170-a43e-95085392e5eb")
+	)
+	(wire
+		(pts
+			(xy 142.24 54.61) (xy 142.24 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2be62cd-16a7-405e-9430-387380a448d6")
 	)
 	(wire
 		(pts
@@ -6123,16 +6143,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 50.8) (xy 142.24 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5ad4c32-255d-404e-b25f-017cc0d46ba1")
-	)
-	(wire
-		(pts
 			(xy 124.46 76.2) (xy 125.73 76.2)
 		)
 		(stroke
@@ -6240,16 +6250,6 @@
 			(type default)
 		)
 		(uuid "fefd180c-b004-43f9-886e-eaabb8dce24f")
-	)
-	(wire
-		(pts
-			(xy 146.05 48.26) (xy 146.05 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff3f0e5b-453a-4244-b844-028552c95643")
 	)
 	(bus
 		(pts
@@ -6706,6 +6706,30 @@
 		(uuid "53a495df-2ec3-47b6-84e3-5eab5f1e0bc4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 262.5444 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "OUTN"
+		(shape output)
+		(at 143.51 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5428324b-73d7-4b21-9f9f-6f6c5187e3fa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 151.4543 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14248,7 +14272,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 142.24 53.34 0)
+		(at 142.24 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14258,7 +14282,7 @@
 		(dnp no)
 		(uuid "dfe06ac4-535c-4c41-af59-d3cf3040a840")
 		(property "Reference" "C4"
-			(at 144.78 52.578 0)
+			(at 144.526 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14269,7 +14293,7 @@
 			)
 		)
 		(property "Value" "6.8pF"
-			(at 144.272 54.356 0)
+			(at 144.018 53.848 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14280,7 +14304,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 142.24 53.34 0)
+			(at 142.24 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14291,7 +14315,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 53.34 0)
+			(at 142.24 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14302,7 +14326,7 @@
 			)
 		)
 		(property "Description" "0603"
-			(at 142.24 63.5 0)
+			(at 142.24 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14313,7 +14337,7 @@
 			)
 		)
 		(property "LCSC" "C1679"
-			(at 142.24 53.34 0)
+			(at 142.24 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
