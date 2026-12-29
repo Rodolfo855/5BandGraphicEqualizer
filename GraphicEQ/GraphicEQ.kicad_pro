@@ -541,7 +541,9 @@
     "net_colors": {
       "GND": "rgb(0, 17, 255)",
       "OUTN": "rgb(255, 208, 0)",
-      "V_BUS": "rgb(101, 255, 19)"
+      "V_BUS": "rgb(101, 255, 19)",
+      "V_NEG": "rgb(227, 18, 255)",
+      "V_POS": "rgb(63, 233, 255)"
     },
     "netclass_assignments": {},
     "netclass_patterns": []
